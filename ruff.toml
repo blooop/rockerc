@@ -1,6 +1,9 @@
 line-length = 100
 
 [lint]
+# Keep the rule set that was the ruff default before 0.16, which enabled many more rules.
+select = ["E4", "E7", "E9", "F"]
+
 # E501: Lines too long (maximum of 79 characters).
 ignore = [
     "E501", # Long line that exceeds maximum allowed length.
