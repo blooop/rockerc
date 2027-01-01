@@ -50,7 +50,7 @@ test = [
 ]
 #These are a list of externally maintained rocker extensions. use pip install rockerc[extensions] to install all of them
 extensions = [
-  "ghrocker==0.0.10",
+  "ghrocker==0.0.11",
   "groot-rocker==0.4.1",
 ]
 
