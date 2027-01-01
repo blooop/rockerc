@@ -40,13 +40,13 @@ python = "3.13.*"
 
 [project.optional-dependencies]
 test = [
-  "pylint>=3.2.5,<=4.0.8",
+  "pylint>=3.2.5,<=4.2.1",
   "pytest-cov>=4.1,<=7.1.0",
-  "pytest>=7.4,<=9.1.1",
-  "hypothesis>=6.104.2,<=6.165.10",
-  "ruff>=0.5.0,<=0.16.5",
-  "coverage>=7.5.4,<=7.16.0",
-  "pre-commit<=4.6.2",
+  "pytest>=7.4,<=9.2.0",
+  "hypothesis>=6.104.2,<=6.179.0",
+  "ruff>=0.5.0,<=0.17.8",
+  "coverage>=7.5.4,<=7.18.1",
+  "pre-commit<=4.7.0",
 ]
 #These are a list of externally maintained rocker extensions. use pip install rockerc[extensions] to install all of them
 extensions = [
